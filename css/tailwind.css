@@ -101,11 +101,15 @@
   }
 
   .quiet-link {
-    @apply break-words text-ink underline decoration-rule underline-offset-[0.2em] transition-colors hover:text-muted;
+    @apply break-words text-ink underline decoration-muted underline-offset-[0.2em] transition-colors hover:text-muted;
   }
 }
 
 input:-webkit-autofill,
 input:-webkit-autofill:focus {
   transition: background-color 600000s 0s, color 600000s 0s;
+}
+
+.prose ol.arabic-numerals {
+  list-style-type: arabic-indic;
 }

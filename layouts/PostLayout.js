@@ -5,9 +5,11 @@ import Tag from '@/components/Tag'
 import siteMetadata from '@/data/siteMetadata'
 import ScrollTopAndComment from '@/components/ScrollTopAndComment'
 import formatDate from '@/lib/utils/formatDate'
+import PostListItem from '@/components/PostListItem'
 
 export default function PostLayout({ frontMatter, authorDetails, next, prev, children }) {
   const { slug, date, title, tags } = frontMatter
+  const more = [next, prev].filter(Boolean)
 
   return (
     <>
@@ -27,37 +29,30 @@ export default function PostLayout({ frontMatter, authorDetails, next, prev, chi
           </div>
         </header>
         <div className="prose max-w-none pt-8 pb-4 dark:prose-dark">{children}</div>
-        <footer className="mt-12 space-y-6">
-          {tags && (
-            <div>
-              {tags.map((tag) => (
-                <Tag key={tag} text={tag} />
+        {tags?.length > 0 && (
+          <p className="mt-10 text-sm leading-7">
+            <span className="mr-3 text-muted">Tags</span>
+            {tags.map((tag) => (
+              <Tag key={tag} text={tag} />
+            ))}
+          </p>
+        )}
+        <footer className="mt-12 hidden border-t border-rule pt-8">
+          <Link href="/blog" className="meta transition-colors hover:text-ink">
+            More writing
+          </Link>
+          {more.length > 0 && (
+            <ul className="mt-6 space-y-8">
+              {more.map((post) => (
+                <PostListItem
+                  key={post.slug}
+                  slug={post.slug}
+                  date={post.date}
+                  title={post.title}
+                />
               ))}
-            </div>
+            </ul>
           )}
-          {(next || prev) && (
-            <div className="space-y-3 text-[1.05rem]">
-              {prev && (
-                <div>
-                  <Link href={`/blog/${prev.slug}`} className="quiet-link">
-                    {prev.title}
-                  </Link>
-                </div>
-              )}
-              {next && (
-                <div>
-                  <Link href={`/blog/${next.slug}`} className="quiet-link">
-                    {next.title}
-                  </Link>
-                </div>
-              )}
-            </div>
-          )}
-          <div>
-            <Link href="/blog" className="quiet-link text-[1.05rem]">
-              More writing
-            </Link>
-          </div>
         </footer>
       </article>
     </>

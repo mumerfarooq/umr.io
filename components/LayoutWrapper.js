@@ -14,7 +14,7 @@ const LayoutWrapper = ({ children }) => {
 
   return (
     <SectionContainer>
-      <div className="flex min-h-screen flex-col justify-between">
+      <div className="flex min-h-screen flex-col">
         <header className="flex items-center justify-between gap-4 border-b border-rule pt-8 pb-5 sm:pt-10">
           <Link
             href="/"
@@ -42,7 +42,7 @@ const LayoutWrapper = ({ children }) => {
             <MobileNav />
           </div>
         </header>
-        <main className="mb-auto pt-10 sm:pt-14">{children}</main>
+        <main className="pt-10 sm:pt-14">{children}</main>
         <Footer />
       </div>
     </SectionContainer>

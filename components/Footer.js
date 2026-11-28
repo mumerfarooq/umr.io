@@ -3,7 +3,7 @@ import SocialIcon from '@/components/social-icons'
 
 export default function Footer() {
   return (
-    <footer className="mt-20 border-t border-rule pt-8 pb-12 sm:mt-24">
+    <footer className="mt-16 border-t border-rule pt-8 pb-12">
       <div className="flex items-center gap-4">
         <SocialIcon kind="mail" href={`mailto:${siteMetadata.email}`} size="5" />
         <SocialIcon kind="github" href={siteMetadata.github} size="5" />
