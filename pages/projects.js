@@ -8,7 +8,7 @@ export default function Projects() {
     <>
       <PageSEO title={`Projects - ${siteMetadata.author}`} description={siteMetadata.description} />
       <div>
-        <div className="border-b border-rule pb-8">
+        <div className="border-b border-rule pt-10 pb-8 sm:pt-14">
           <h1 className="page-heading">Projects</h1>
         </div>
         <div className="container py-12">

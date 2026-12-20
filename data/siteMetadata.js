@@ -5,7 +5,7 @@ const siteMetadata = {
   description: 'Notes on markets, incentives, and how products get built.',
   language: 'en-us',
   siteUrl: 'https://www.umr.io',
-  theme: 'system', // system, dark or light
+  theme: 'dark', // light, dusk, or dark
   siteRepo: 'https://github.com/timlrx/tailwind-nextjs-starter-blog',
   //siteLogo: '/static/images/logo.png',
   siteLogo: '/static/images/avatar.png',

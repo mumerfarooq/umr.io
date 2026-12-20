@@ -14,13 +14,13 @@ export default function Tags({ tags }) {
   return (
     <>
       <PageSEO title={`Tags - ${siteMetadata.author}`} description="Things I write about" />
-      <h1 className="page-heading">Tags</h1>
+      <h1 className="page-heading pt-10 sm:pt-14">Tags</h1>
       <ul className="mt-12 space-y-3">
-        {Object.keys(tags).length === 0 && <li className="text-muted">No tags found.</li>}
+        {Object.keys(tags).length === 0 && <li>No tags found.</li>}
         {sortedTags.map((t) => (
-          <li key={t} className="text-[1.05rem]">
+          <li key={t} className="text-[1.15rem]">
             <Tag text={t} />
-            <span className="text-sm text-muted">{` (${tags[t]})`}</span>
+            <span className="text-sm">{` (${tags[t]})`}</span>
           </li>
         ))}
       </ul>

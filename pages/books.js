@@ -10,12 +10,12 @@ export default function Books() {
         title={`Bookshelf - ${siteMetadata.author}`}
         description={siteMetadata.description}
       />
-      <h1 className="page-heading">Bookshelf</h1>
-      <ul className="mt-12 space-y-5">
+      <h1 className="page-heading pt-10 sm:pt-14">Bookshelf</h1>
+      <ul className="index-list mt-12">
         {recommendedBooks.map((d) => (
           <li key={d.title}>
-            <Link href={d.href} className="quiet-link text-[1.05rem] leading-7">
-              {d.title}
+            <Link href={d.href} className="index-row">
+              <h2>{d.title}</h2>
             </Link>
           </li>
         ))}

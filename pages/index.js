@@ -16,20 +16,22 @@ export default function Home({ posts }) {
     <>
       <PageSEO title={siteMetadata.title} description={siteMetadata.description} />
 
-      <h1 className="page-heading">Umer Farooq</h1>
-      <p className="mt-4 text-[1.05rem] leading-7 text-ink">San Francisco.</p>
+      <section className="home-hero">
+        <h1>Umer Farooq</h1>
+        <p>San Francisco.</p>
+      </section>
 
-      <section className="pt-12">
-        {!posts.length && <p className="text-muted">No posts yet.</p>}
+      <section className="pt-2">
+        {!posts.length && <p>No posts yet.</p>}
 
-        <ul className="space-y-8">
+        <ul className="index-list">
           {posts.slice(0, MAX_DISPLAY).map((frontMatter) => (
             <PostListItem key={frontMatter.slug} {...frontMatter} />
           ))}
         </ul>
 
         {posts.length > MAX_DISPLAY && (
-          <p className="pt-8 text-[1.05rem]">
+          <p className="pt-8 text-[1.15rem]">
             <Link href="/blog" className="quiet-link">
               More here
             </Link>

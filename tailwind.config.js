@@ -1,5 +1,7 @@
 const colors = require('tailwindcss/colors')
 
+const editorial = ['"Computer Editorial Serif"', 'Georgia', '"Times New Roman"', 'serif']
+
 module.exports = {
   experimental: {
     optimizeUniversalDefaults: true,
@@ -24,10 +26,19 @@ module.exports = {
         14: '3.5rem',
       },
       fontFamily: {
-        display: ['"Inter Tight"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        serif: ['"Inter Tight"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        sans: ['"Inter Tight"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-        mono: ['"Inter Tight"', 'Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+        display: editorial,
+        serif: editorial,
+        sans: editorial,
+        mono: [
+          'ui-monospace',
+          'SFMono-Regular',
+          'Menlo',
+          'Monaco',
+          'Consolas',
+          '"Liberation Mono"',
+          '"Courier New"',
+          'monospace',
+        ],
       },
       colors: {
         paper: 'var(--paper)',
@@ -79,17 +90,17 @@ module.exports = {
       typography: (theme) => ({
         DEFAULT: {
           css: {
-            fontSize: '1.05rem',
-            lineHeight: '1.75',
-            maxWidth: '42rem',
+            fontSize: 'clamp(1.1rem, 1.35vw, 1.26rem)',
+            lineHeight: '1.66',
+            maxWidth: '44rem',
             color: 'var(--ink)',
             fontFamily: theme('fontFamily.serif').join(', '),
             '--tw-prose-body': 'var(--ink)',
             '--tw-prose-headings': 'var(--ink)',
             '--tw-prose-links': 'var(--ink)',
             '--tw-prose-bold': 'var(--ink)',
-            '--tw-prose-counters': 'var(--ink-muted)',
-            '--tw-prose-bullets': 'var(--ink-muted)',
+            '--tw-prose-counters': 'var(--ink)',
+            '--tw-prose-bullets': 'var(--ink)',
             '--tw-prose-hr': 'var(--rule)',
             '--tw-prose-quotes': 'var(--ink)',
             '--tw-prose-quote-borders': 'var(--accent)',
@@ -98,37 +109,42 @@ module.exports = {
             a: {
               color: 'var(--ink)',
               textDecoration: 'underline',
-              textDecorationThickness: '1px',
+              textDecorationThickness: '0.075em',
               textUnderlineOffset: '0.18em',
               fontWeight: '400',
-              '&:hover': {
-                color: 'var(--ink-muted)',
-              },
             },
             h1: {
               fontFamily: theme('fontFamily.sans').join(', '),
               fontWeight: '400',
-              letterSpacing: '-0.02em',
+              letterSpacing: '-0.045em',
               color: 'var(--ink)',
-              lineHeight: '1.2',
+              lineHeight: '0.96',
             },
             h2: {
               fontFamily: theme('fontFamily.sans').join(', '),
               fontWeight: '400',
-              letterSpacing: '-0.015em',
+              letterSpacing: '-0.048em',
               color: 'var(--ink)',
-              marginTop: '2.4rem',
-              marginBottom: '0.8rem',
+              fontSize: 'clamp(1.85rem, 4vw, 2.8rem)',
+              lineHeight: '1',
+              marginTop: '2.8rem',
+              marginBottom: '1rem',
             },
             h3: {
               fontFamily: theme('fontFamily.sans').join(', '),
               fontWeight: '400',
+              letterSpacing: '-0.025em',
               color: 'var(--ink)',
+              fontSize: 'clamp(1.4rem, 2.5vw, 1.9rem)',
+              lineHeight: '1.1',
             },
             h4: {
               fontFamily: theme('fontFamily.sans').join(', '),
               fontWeight: '400',
               color: 'var(--ink)',
+            },
+            strong: {
+              fontWeight: '700',
             },
             code: {
               color: 'var(--ink)',
@@ -148,9 +164,10 @@ module.exports = {
               content: 'none',
             },
             pre: {
-              backgroundColor: '#1b1713',
-              color: '#f0e9dc',
-              borderRadius: '4px',
+              backgroundColor: '#111111',
+              color: '#f4f4f4',
+              borderRadius: '0',
+              border: '1px solid var(--rule)',
               padding: '1.35rem 1.5rem',
               code: {
                 backgroundColor: 'transparent',
@@ -166,11 +183,12 @@ module.exports = {
               borderLeftColor: 'var(--accent)',
               borderLeftWidth: '2px',
               color: 'var(--ink)',
-              paddingLeft: '1.1rem',
+              paddingLeft: '1.4rem',
+              fontSize: '1.12em',
             },
             p: {
               marginTop: '0',
-              marginBottom: '1.25rem',
+              marginBottom: '1.25em',
             },
             li: {
               marginTop: '0.4rem',
@@ -188,8 +206,8 @@ module.exports = {
             '--tw-prose-headings': 'var(--ink)',
             '--tw-prose-links': 'var(--ink)',
             '--tw-prose-bold': 'var(--ink)',
-            '--tw-prose-counters': 'var(--ink-muted)',
-            '--tw-prose-bullets': 'var(--ink-muted)',
+            '--tw-prose-counters': 'var(--ink)',
+            '--tw-prose-bullets': 'var(--ink)',
             '--tw-prose-hr': 'var(--rule)',
             '--tw-prose-quotes': 'var(--ink)',
             '--tw-prose-quote-borders': 'var(--accent)',
@@ -197,9 +215,6 @@ module.exports = {
             '--tw-prose-code-bg': 'var(--paper-2)',
             a: {
               color: 'var(--ink)',
-              '&:hover': {
-                color: 'var(--ink-muted)',
-              },
             },
             h1: {
               color: 'var(--ink)',
@@ -218,8 +233,8 @@ module.exports = {
               backgroundColor: 'var(--paper-2)',
             },
             pre: {
-              backgroundColor: '#0f0d0b',
-              color: '#f0e9dc',
+              backgroundColor: '#111111',
+              color: '#f4f4f4',
             },
             blockquote: {
               borderLeftColor: 'var(--accent)',

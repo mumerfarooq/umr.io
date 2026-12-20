@@ -21,8 +21,8 @@ export default function ListLayout({
 
   return (
     <>
-      <h1 className="page-heading">{title}</h1>
-      {description && <p className="mt-4 text-[1.05rem] leading-7 text-ink">{description}</p>}
+      <h1 className="page-heading pt-10 sm:pt-14">{title}</h1>
+      {description && <p className="article-dek">{description}</p>}
       {posts.length > 10 && (
         <div className="mt-6">
           <input
@@ -30,13 +30,13 @@ export default function ListLayout({
             type="text"
             onChange={(e) => setSearchValue(e.target.value)}
             placeholder="Search"
-            className="block w-full max-w-md border-0 border-b border-rule bg-transparent px-0 py-2 text-[1.05rem] text-ink placeholder:text-muted focus:border-ink focus:ring-0"
+            className="block w-full max-w-md border-0 border-b border-rule bg-transparent px-0 py-2 text-[1.05rem] text-ink placeholder:text-ink focus:border-ink focus:ring-0"
           />
         </div>
       )}
 
-      <ul className="mt-12 space-y-8">
-        {!filteredBlogPosts.length && <li className="text-muted">No posts found.</li>}
+      <ul className="index-list mt-12">
+        {!filteredBlogPosts.length && <li className="py-5">No posts found.</li>}
         {displayPosts.map((frontMatter) => (
           <PostListItem key={frontMatter.slug} prefix={prefix} {...frontMatter} />
         ))}

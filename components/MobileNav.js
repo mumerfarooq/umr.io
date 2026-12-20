@@ -44,7 +44,7 @@ const MobileNav = () => {
         }`}
       >
         <div className="flex items-center justify-between px-5 pt-8 pb-5">
-          <span className="text-lg text-ink">{siteMetadata.headerTitle}</span>
+          <span className="wordmark">{siteMetadata.headerTitle}</span>
           <button
             type="button"
             className="flex h-9 w-9 items-center justify-center text-ink"
@@ -70,8 +70,8 @@ const MobileNav = () => {
             <div key={link.title} className="border-b border-rule py-5">
               <Link
                 href={link.href}
-                className={`text-2xl transition-colors ${
-                  isActiveLink(link.href) ? 'text-ink' : 'text-muted hover:text-ink'
+                className={`text-2xl lowercase tracking-[-0.03em] ${
+                  isActiveLink(link.href) ? 'text-ink' : 'text-ink'
                 }`}
                 onClick={onToggleNav}
               >

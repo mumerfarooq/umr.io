@@ -15,34 +15,33 @@ const LayoutWrapper = ({ children }) => {
   return (
     <SectionContainer>
       <div className="flex min-h-screen flex-col">
-        <header className="flex items-center justify-between gap-4 border-b border-rule pt-8 pb-5 sm:pt-10">
-          <Link
-            href="/"
-            aria-label={siteMetadata.headerTitle}
-            className="text-lg tracking-tight text-ink hover:text-muted"
-          >
-            {siteMetadata.headerTitle}
-          </Link>
-          <div className="flex items-center gap-1">
-            <nav className="hidden items-baseline gap-5 sm:flex">
-              {headerNavLinks.map((link) => (
-                <Link
-                  key={link.title}
-                  href={link.href}
-                  target={link.href.startsWith('http') ? '_blank' : '_self'}
-                  className={`text-sm transition-colors ${
-                    isActiveLink(link.href) ? 'text-ink' : 'text-muted hover:text-ink'
-                  }`}
-                >
-                  {link.title}
-                </Link>
-              ))}
+        <header className="site-header">
+          <div className="masthead">
+            <Link href="/" aria-label={siteMetadata.headerTitle} className="wordmark">
+              {siteMetadata.headerTitle}
+            </Link>
+            <nav className="primary-nav hidden justify-self-center sm:block" aria-label="Primary">
+              <ul className="flex items-center gap-6">
+                {headerNavLinks.map((link) => (
+                  <li key={link.title}>
+                    <Link
+                      href={link.href}
+                      target={link.href.startsWith('http') ? '_blank' : '_self'}
+                      aria-current={isActiveLink(link.href) ? 'page' : undefined}
+                    >
+                      {link.title}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
             </nav>
-            <ThemeSwitch />
-            <MobileNav />
+            <div className="flex items-center justify-end gap-2">
+              <ThemeSwitch />
+              <MobileNav />
+            </div>
           </div>
         </header>
-        <main className="pt-10 sm:pt-14">{children}</main>
+        <main className="flex-1">{children}</main>
         <Footer />
       </div>
     </SectionContainer>
