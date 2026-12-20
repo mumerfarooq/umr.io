@@ -164,7 +164,7 @@ module.exports = {
               content: 'none',
             },
             pre: {
-              backgroundColor: '#111111',
+              backgroundColor: '#1b1713',
               color: '#f4f4f4',
               borderRadius: '0',
               border: '1px solid var(--rule)',
@@ -233,7 +233,7 @@ module.exports = {
               backgroundColor: 'var(--paper-2)',
             },
             pre: {
-              backgroundColor: '#111111',
+              backgroundColor: '#1b1713',
               color: '#f4f4f4',
             },
             blockquote: {

@@ -56,7 +56,7 @@ const ThemeSwitch = () => {
 
   useEffect(() => setMounted(true), [])
 
-  const current = mounted ? theme || resolvedTheme || 'dark' : 'dark'
+  const current = mounted ? theme || resolvedTheme || 'light' : 'light'
 
   return (
     <div className="theme-toggle" role="radiogroup" aria-label="Reading theme">
