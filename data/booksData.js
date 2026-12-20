@@ -110,8 +110,7 @@ export const recommendedBooks = [
     href: 'https://www.amazon.com/Poor-Charlies-Almanack-Essential-Charles/dp/1953953239',
   },
   {
-    title:
-      "The Dilbert Principle: A Cubicle's-Eye View of Bosses, Meetings, Management Fads & Other Workplace Afflictions",
+    title: 'The Dilbert Principle',
     href: 'https://www.amazon.com/Dilbert-Principle-Cubicles-Eye-Management-Afflictions/dp/0887307876',
   },
   {
