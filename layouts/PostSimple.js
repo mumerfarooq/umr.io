@@ -7,7 +7,7 @@ import Tag from '@/components/Tag'
 import ScrollTopAndComment from '@/components/ScrollTopAndComment'
 
 export default function PostSimple({ frontMatter, next, prev, children }) {
-  const { date, title, tags, summary } = frontMatter
+  const { date, title, tags } = frontMatter
 
   return (
     <>
@@ -15,11 +15,12 @@ export default function PostSimple({ frontMatter, next, prev, children }) {
       <ScrollTopAndComment />
       <article>
         <header className="article-header">
-          <PageTitle>{title}</PageTitle>
-          {summary && <p className="article-dek">{summary}</p>}
-          <time className="meta mt-8" dateTime={date}>
-            {formatDate(date, { month: 'long' })}
+          <time className="meta" dateTime={date}>
+            {formatDate(date, { month: 'short' })}
           </time>
+          <div className="mt-3">
+            <PageTitle>{title}</PageTitle>
+          </div>
         </header>
         <div className="article-frame">
           <div className="prose max-w-none pt-8 pb-4 dark:prose-dark">{children}</div>

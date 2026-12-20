@@ -8,7 +8,7 @@ import formatDate from '@/lib/utils/formatDate'
 import PostListItem from '@/components/PostListItem'
 
 export default function PostLayout({ frontMatter, authorDetails, next, prev, children }) {
-  const { slug, date, title, tags, summary } = frontMatter
+  const { slug, date, title, tags } = frontMatter
   const more = [next, prev].filter(Boolean)
 
   return (
@@ -21,12 +21,11 @@ export default function PostLayout({ frontMatter, authorDetails, next, prev, chi
       <ScrollTopAndComment />
       <article>
         <header className="article-header">
-          <PageTitle>{title}</PageTitle>
-          {summary && <p className="article-dek">{summary}</p>}
-          <div className="mt-8 flex flex-wrap gap-x-6 gap-y-2">
-            <time className="meta" dateTime={date}>
-              {formatDate(date, { month: 'long' })}
-            </time>
+          <time className="meta" dateTime={date}>
+            {formatDate(date, { month: 'short' })}
+          </time>
+          <div className="mt-3">
+            <PageTitle>{title}</PageTitle>
           </div>
         </header>
         <div className="article-frame">
