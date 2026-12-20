@@ -20,40 +20,42 @@ export default function PostLayout({ frontMatter, authorDetails, next, prev, chi
       />
       <ScrollTopAndComment />
       <article>
-        <header>
+        <header className="article-header">
           <time className="meta" dateTime={date}>
             {formatDate(date, { month: 'short' })}
           </time>
-          <div className="mt-2">
+          <div className="mt-3">
             <PageTitle>{title}</PageTitle>
           </div>
         </header>
-        <div className="prose max-w-none pt-8 pb-4 dark:prose-dark">{children}</div>
-        {tags?.length > 0 && (
-          <p className="mt-10 text-sm leading-7">
-            <span className="mr-3 text-muted">Tags</span>
-            {tags.map((tag) => (
-              <Tag key={tag} text={tag} />
-            ))}
-          </p>
-        )}
-        <footer className="mt-12 hidden border-t border-rule pt-8">
-          <Link href="/blog" className="meta transition-colors hover:text-ink">
-            More writing
-          </Link>
-          {more.length > 0 && (
-            <ul className="mt-6 space-y-8">
-              {more.map((post) => (
-                <PostListItem
-                  key={post.slug}
-                  slug={post.slug}
-                  date={post.date}
-                  title={post.title}
-                />
+        <div className="article-frame">
+          <div className="prose max-w-none pt-8 pb-4 dark:prose-dark">{children}</div>
+          {tags?.length > 0 && (
+            <p className="mt-10 text-sm leading-7">
+              <span className="mr-3">Tags</span>
+              {tags.map((tag) => (
+                <Tag key={tag} text={tag} />
               ))}
-            </ul>
+            </p>
           )}
-        </footer>
+          <footer className="mt-12 hidden border-t border-rule pt-8">
+            <Link href="/blog" className="meta">
+              More writing
+            </Link>
+            {more.length > 0 && (
+              <ul className="index-list mt-6">
+                {more.map((post) => (
+                  <PostListItem
+                    key={post.slug}
+                    slug={post.slug}
+                    date={post.date}
+                    title={post.title}
+                  />
+                ))}
+              </ul>
+            )}
+          </footer>
+        </div>
       </article>
     </>
   )

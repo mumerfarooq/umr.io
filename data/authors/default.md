@@ -2,7 +2,7 @@
 name: Umer Farooq
 avatar: /static/images/avatar.png
 email: omer.farooque@gmail.com
-twitter: https://twitter.com/gulshaniya
+twitter: https://x.com/gulshaniya
 linkedin: https://www.linkedin.com/in/umerf1/
 github: https://github.com/mumerfarooq
 ---

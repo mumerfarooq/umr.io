@@ -36,7 +36,7 @@ const SocialIcon = ({ kind, href, size = 8 }) => {
       rel="noopener noreferrer"
       href={href}
     >
-      <span className="sr-only">{kind}</span>
+      <span className="sr-only">{kind === 'twitter' ? 'X' : kind}</span>
       <SocialSvg className={`fill-current ${sizeClass}`} />
     </a>
   )

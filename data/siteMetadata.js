@@ -5,7 +5,7 @@ const siteMetadata = {
   description: 'Notes on markets, incentives, and how products get built.',
   language: 'en-us',
   siteUrl: 'https://www.umr.io',
-  theme: 'system', // system, dark or light
+  theme: 'light', // light, dusk, or dark
   siteRepo: 'https://github.com/timlrx/tailwind-nextjs-starter-blog',
   //siteLogo: '/static/images/logo.png',
   siteLogo: '/static/images/avatar.png',
@@ -13,7 +13,7 @@ const siteMetadata = {
   socialBanner: '/static/images/avatar.png',
   email: 'omer.farooque@gmail.com',
   github: 'https://github.com/mumerfarooq',
-  twitter: 'https://twitter.com/gulshaniya/',
+  twitter: 'https://x.com/gulshaniya/',
   facebook: 'https://facebook.com',
   youtube: '',
   linkedin: 'https://www.linkedin.com/in/umerf1/',

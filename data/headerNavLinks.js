@@ -1,7 +1,7 @@
 const headerNavLinks = [
-  { href: '/blog', title: 'Writing' },
-  { href: '/books', title: 'Bookshelf' },
-  { href: 'https://shop.umr.io', title: 'Shop' },
+  { href: '/blog', title: 'writing' },
+  { href: '/books', title: 'bookshelf' },
+  { href: 'https://shop.umr.io', title: 'shop' },
 ]
 
 export default headerNavLinks
