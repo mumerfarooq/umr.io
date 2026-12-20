@@ -105,6 +105,23 @@ export const recommendedBooks = [
     title: 'Notes from Underground',
     href: 'https://www.amazon.com/Underground-Vintage-Classics-Fyodor-Dostoevsky/dp/067973452X/',
   },
+  {
+    title: "Poor Charlie's Almanack",
+    href: 'https://www.amazon.com/Poor-Charlies-Almanack-Essential-Charles/dp/1953953239',
+  },
+  {
+    title:
+      "The Dilbert Principle: A Cubicle's-Eye View of Bosses, Meetings, Management Fads & Other Workplace Afflictions",
+    href: 'https://www.amazon.com/Dilbert-Principle-Cubicles-Eye-Management-Afflictions/dp/0887307876',
+  },
+  {
+    title: 'Pakistan: Origins, Identity and Future',
+    href: 'https://www.amazon.com/Pakistan-Pervez-Hoodbhoy/dp/103245895X',
+  },
+  {
+    title: 'Points of Entry: Encounters at the Origin-Sites of Pakistan',
+    href: 'https://www.amazon.com/Points-Entry-Encounters-Origin-Pakistan/dp/9387578461',
+  },
 ]
 export const backlogBooks = [
   {
