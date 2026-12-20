@@ -17,9 +17,7 @@ export default function Home({ posts }) {
       <PageSEO title={siteMetadata.title} description={siteMetadata.description} />
 
       <h1 className="page-heading">Umer Farooq</h1>
-      <p className="mt-4 text-[1.05rem] leading-7 text-ink">
-        I write about product, markets, and how things get built. San Francisco.
-      </p>
+      <p className="mt-4 text-[1.05rem] leading-7 text-ink">San Francisco.</p>
 
       <section className="pt-12">
         {!posts.length && <p className="text-muted">No posts yet.</p>}
