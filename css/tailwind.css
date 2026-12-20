@@ -241,6 +241,10 @@
     @apply grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-6 border-b border-rule py-5 no-underline;
   }
 
+  .index-list > li:last-child .index-row {
+    @apply border-b-0;
+  }
+
   .index-row h2,
   .index-row h3 {
     @apply m-0 font-normal tracking-[-0.025em] text-ink;

@@ -13,7 +13,7 @@ const siteMetadata = {
   socialBanner: '/static/images/avatar.png',
   email: 'omer.farooque@gmail.com',
   github: 'https://github.com/mumerfarooq',
-  twitter: 'https://twitter.com/gulshaniya/',
+  twitter: 'https://x.com/gulshaniya/',
   facebook: 'https://facebook.com',
   youtube: '',
   linkedin: 'https://www.linkedin.com/in/umerf1/',
