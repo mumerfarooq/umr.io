@@ -38,22 +38,22 @@
   :root {
     --paper: #fffbeb;
     --paper-2: #fff7d6;
-    --ink: #000000;
-    --ink-muted: #686868;
+    --ink: #142d57;
+    --ink-muted: rgba(20, 45, 87, 0.55);
     --rule: #e5dcc0;
-    --accent: #000000;
-    --accent-hover: #686868;
+    --accent: #142d57;
+    --accent-hover: rgba(20, 45, 87, 0.7);
     --header-height: 5rem;
   }
 
   html[data-theme='light'] {
     --paper: #fffbeb;
     --paper-2: #fff7d6;
-    --ink: #000000;
-    --ink-muted: #686868;
+    --ink: #142d57;
+    --ink-muted: rgba(20, 45, 87, 0.55);
     --rule: #e5dcc0;
-    --accent: #000000;
-    --accent-hover: #686868;
+    --accent: #142d57;
+    --accent-hover: rgba(20, 45, 87, 0.7);
   }
 
   html[data-theme='dusk'] {
