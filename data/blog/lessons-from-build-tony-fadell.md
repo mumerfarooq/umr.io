@@ -11,13 +11,13 @@ I highly recommend Tony Fadell's book [Build: An Unorthodox Guide to Making Thin
 
 You can also skip to the bullet point [TLDR](#TLDR) section at the bottom.
 
-## Recognise the asshole
+## Recognize the asshole
 
 During your professional journey, you may encounter individuals who are difficult to work with. It is important for you to identify the type of person you are dealing with to navigate the situation. There are the types of assholes that you may encounter:
 
 ### Political assholes
 
-People who are concerned with advancing their own political agendas, rather than the success of the project or team, can be referred to as "political assholes." These individuals may focus on appearances and be hesitant to take risks. It is important not to get too caught up in their behaviour, as eventually they will be held accountable for their actions.
+People who are concerned with advancing their own political agendas, rather than the success of the project or team, can be referred to as "political assholes." These individuals may focus on appearances and be hesitant to take risks. It is important not to get too caught up in their behavior, as eventually they will be held accountable for their actions.
 
 **Based on my experience in startups, I have noticed that these types of individuals are often hired as executives during the scaling phase, and tend to come from larger corporations.** These are the individuals who care more about themselves rather than the product.
 
@@ -27,9 +27,9 @@ These are the people who are devoted to the success of the product and are willi
 
 These are the individuals that you should aim to work with or work for. As they are driven by a strong sense of purpose and are open to hearing different perspectives. In my experience, founders often fall into this category. If the startup you are a part of is successful, it is likely due to the efforts of a mission-driven asshole. **I am not implying that being an asshole is a necessary requirement for success**
 
-## Recognise the decision
+## Recognize the decision
 
-Recognising the decision at hand is crucial. A lesson that stuck with me is the importance of identifying whether a decision is driven by data or by opinion. Being clear about the nature of the decision can help prevent conflicts within a team. As people may have differing viewpoints on the type of decision being made.
+Recognizing the decision at hand is crucial. A lesson that stuck with me is the importance of identifying whether a decision is driven by data or by opinion. Being clear about the nature of the decision can help prevent conflicts within a team. As people may have differing viewpoints on the type of decision being made.
 
 ### Data-driven
 
@@ -52,7 +52,7 @@ The following are additional pieces of wisdom from the book that resonated with 
 - As a business, never outsource your problem before trying to fix it yourself. Especially if it's crucial to the future success of the business.
 - Product manager's main job is to make sure the teams do not lose sight of the main goal, which is happy customers.
 - Mission driven assholes can be the best of assholes to work with.
-- Recognise the decision in terms of data vs opinion. Data cannot solve an opinion based problem.
+- Recognize the decision in terms of data vs opinion. Data cannot solve an opinion based problem.
 - Try to get better at storytelling.
 - Avoid management consultants.
 - **In the end, there are two things that matter: products and the people. What you build and who you build it with.**

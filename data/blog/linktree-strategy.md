@@ -47,11 +47,11 @@ One of the good problems, Linktree has is the long tail of user personas and use
 
 So how do you solve this problem?
 
-You do what companies like Apple, Microsoft, Shopify have done in the past. You build a developer platform, where the developers are incentivised to build niche apps catering the long tail. This is the exact strategy followed by one of Linktree's competitor [Koji](https://withkoji.com/) with it's [app store](https://withkoji.com/apps) and [developer platform.](https://withkoji.com/developer)
+You do what companies like Apple, Microsoft, Shopify have done in the past. You build a developer platform, where the developers are incentivized to build niche apps catering the long tail. This is the exact strategy followed by one of Linktree's competitor [Koji](https://withkoji.com/) with it's [app store](https://withkoji.com/apps) and [developer platform.](https://withkoji.com/developer)
 
 ### Prediction:
 
-The more you look at it the more you realise, Linktree is a [website builder](https://beacons.ai/i/website-builder). Unless Linktree manages to scale up it's revenue streams and be the ultimate one stop shop like Shopify, it's hard to see it compete, specially with its very weak tech moat. My gut feels says it could be a good acquisition for companies like Automatic.
+The more you look at it the more you realize, Linktree is a [website builder](https://beacons.ai/i/website-builder). Unless Linktree manages to scale up it's revenue streams and be the ultimate one stop shop like Shopify, it's hard to see it compete, specially with its very weak tech moat. My gut feels says it could be a good acquisition for companies like Automatic.
 
 ## <a name="TLDR"></a> TLDR - Summary
 

@@ -17,8 +17,8 @@ Anyone who has worked with me knows that I love talking about payments. As fate 
 
 This single interface enabled the internal payments team to move quickly on
 
-- Customising user's checkout payment methods wrt geolocation, currency and past behaviour.
-- Optimising authorization rate by retrying failed deposits.
+- Customizing user's checkout payment methods wrt geolocation, currency and past behavior.
+- Optimizing authorization rate by retrying failed deposits.
 - Manage fraud by limiting payment methods to suspicious traffic.
 - Implement deposit routing workflows to maintain chargeback ratio across all payment providers. Also sometimes vendor pricing depended on volume.
 
@@ -30,7 +30,7 @@ Also, all this come with costs and challenges. The costs being that your payment
 
 Primer solution to the problems mentioned above can be broken down into three different products.
 
-- **Universal Checkout** which enables the developer to implement only one integration to enable providers such as Stripe, Adyen, Klarna. All customisable via the Dashboard.
+- **Universal Checkout** which enables the developer to implement only one integration to enable providers such as Stripe, Adyen, Klarna. All customizable via the Dashboard.
 
 - **Workflows** This is where the zapier analogy hits home. After implementing the Universal Checkout you do not need to implement anything else, you can simply configure your payments workflows using a drag and drop editor. For example if the deposit is greater than $5000 please route it through Stripe instead of Adyen.
 
@@ -48,13 +48,13 @@ Some reasons include:
 
 ## Competitors:
 
-There are many challenges which Primer will face. Some could be from established payment ochestrators such as [Spreedly](https://www.spreedly.com/), [Corefy](https://corefy.com/) and [Paydock](https://paydock.com/) but none of them position themselves as a complete end-to-end payment platform. My gut feels say that I would be more worried about [Very Good Security](https://www.verygoodsecurity.com/payment-optimization) as they provide payment data security as a service which is the backbone needed for payment optimisation.
+There are many challenges which Primer will face. Some could be from established payment ochestrators such as [Spreedly](https://www.spreedly.com/), [Corefy](https://corefy.com/) and [Paydock](https://paydock.com/) but none of them position themselves as a complete end-to-end payment platform. My gut feels say that I would be more worried about [Very Good Security](https://www.verygoodsecurity.com/payment-optimization) as they provide payment data security as a service which is the backbone needed for payment optimization.
 
 ## Timing:
 
 As you can see payment orchestration is nothing new but WHY will Primer be successful? One word **Timing.**
 
-Timing is the most emphasised T of the four Ts (TAM, TECH, TEAM, TIMING) framework promoted by the legendary Indian angel investor [Anupam Mithal.](https://mobile.twitter.com/anupammittal) Looking at the success of automation platforms such as Zapier and the prevalence of different payment providers the conditions are perfect. Primer can be the solution businesses need.
+Timing is the most emphasized T of the four Ts (TAM, TECH, TEAM, TIMING) framework promoted by the legendary Indian angel investor [Anupam Mithal.](https://mobile.twitter.com/anupammittal) Looking at the success of automation platforms such as Zapier and the prevalence of different payment providers the conditions are perfect. Primer can be the solution businesses need.
 
 I will leave you with tweets from the founders of [Deputy](https://www.deputy.com/) and [Mixpanel.](https://mixpanel.com/)
 
