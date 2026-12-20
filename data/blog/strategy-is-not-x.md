@@ -8,7 +8,7 @@ images: []
 layout: PostLayout
 ---
 
-The world is filled with either bad strategy or imitations of it. As for most things in life, it is easier to identify a terrible version than it is to recognise a good one.
+The world is filled with either bad strategy or imitations of it. As for most things in life, it is easier to identify a terrible version than it is to recognize a good one.
 
 To my surprise, I enjoyed reading [Good Strategy/Bad Strategy: The Difference and Why It Matters](https://www.amazon.com.au/Good-Strategy-Bad-Difference-Matters/dp/0307886239). Below are my top learnings from the masterpiece. You can also skip to the bullet point [TLDR](#TLDR) section at the bottom.
 
@@ -18,7 +18,7 @@ When I reflect on my ten-year work experience at start-ups, this lesson hits hom
 
 ### Strategy is not a checklist of things to do.
 
-Echoing the sentiment above, put a ✋ up when you enquired about strategy and in return got an OKRs excel sheet or a product roadmap.
+Echoing the sentiment above, put a ✋ up when you inquired about strategy and in return got an OKRs excel sheet or a product roadmap.
 
 ### Strategy should not come from a template.
 
@@ -26,7 +26,7 @@ Have you noticed how many strategy presentations look like cookie-cutter consult
 
 ### Strategy is not a vision statement.
 
-A vision statement is another thing which is thrown around when we talk about strategy. One needs to realise that strategy is not the destination. For example, if you read WellsFargo's mission statement
+A vision statement is another thing which is thrown around when we talk about strategy. One needs to realize that strategy is not the destination. For example, if you read WellsFargo's mission statement
 
 > Our vision is to satisfy our customers' financial needs and help them succeed financially
 
@@ -38,9 +38,9 @@ They both have almost the same vision. WellsFargo is a bank which wants to remai
 
 ### What does good strategy look like?
 
-I am not sure, but it starts with self reflection, which is hard. It is easier to describe a competitor strategy rather than yours. May be it comes from the fact that for human beings, it is easier to recognise how the other entity is different. Compared to the self reflection needed to understand what makes you different.
+I am not sure, but it starts with self reflection, which is hard. It is easier to describe a competitor strategy rather than yours. May be it comes from the fact that for human beings, it is easier to recognize how the other entity is different. Compared to the self reflection needed to understand what makes you different.
 
-The exercise of self reflection should be focussed on identifying your strengths, challenges you face and mostly saying NO to different pathways.
+The exercise of self reflection should be focused on identifying your strengths, challenges you face and mostly saying NO to different pathways.
 
 Overall, I enjoyed reading the book and highly recommend it to you.
 
